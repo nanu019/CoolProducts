@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CoolProducts - Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>CoolProducts</h1>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+    <p>Trendy clothes & accessories — shop your style!</p>
+  </header>
+
+  <nav>
+    <a href="#clothes">Clothes</a>
+    <a href="#accessories">Accessories</a>
+    <a href="#cart" onclick="openCart()">Cart (<span id="cartCount">0</span>)</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Welcome, <span id="userName">Guest</span> 👋</h2>
+    <p>Discover fashion that fits your vibe. Fresh arrivals every week!</p>
+  </section>
+
+  <section class="products-section" id="clothes">
+    <h3 class="section-title">👕 Clothes Collection</h3>
+    <div class="grid" id="gridClothes"></div>
+  </section>
+
+  <section class="products-section" id="accessories">
+    <h3 class="section-title">🕶️ Accessories Collection</h3>
+    <div class="grid" id="gridAccessories"></div>
+  </section>
+
+  <!-- Cart modal -->
+  <div id="cartModal" class="cart-modal hidden">
+    <div class="cart-content">
+      <h3>Your Cart</h3>
+      <div id="cartItems"></div>
+      <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center;">
+        <div class="cart-total"><strong>Total:</strong> ₹<span id="cartTotal">0</span></div>
+        <div>
+          <button class="btn btn-light" onclick="closeCart()">Continue</button>
+          <button class="btn btn-primary" id="checkoutBtn">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 CoolProducts | Designed by Abhijot Singh</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <!-- Stripe.js will be loaded dynamically by script.js -->
+</body>
+</html>
